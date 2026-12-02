@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02T10:21:45.868190+08:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="arterial_general.nod.xml"/>
+        <edge-files value="arterial_general.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="arterial_general.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.cycle.time value="90"/>
+        <tls.default-type value="static"/>
+    </tls_building>
+
+    <junctions>
+        <no-internal-links value="true"/>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" lefthand="true" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,-800.00,3000.00,800.00" origBoundary="0.00,-800.00,3000.00,800.00" projParameter="!"/>
+
+    <edge id="art1" from="w" to="s1" priority="3" length="1500.00">
+        <lane id="art1_0" index="0" speed="13.89" length="1500.00" shape="0.00,8.00 1496.00,8.00"/>
+        <lane id="art1_1" index="1" speed="13.89" length="1500.00" shape="0.00,4.80 1496.00,4.80"/>
+        <lane id="art1_2" index="2" speed="13.89" length="1500.00" shape="0.00,1.60 1496.00,1.60"/>
+    </edge>
+    <edge id="art2" from="s1" to="e" priority="3" length="1500.00">
+        <lane id="art2_0" index="0" speed="13.89" length="1500.00" shape="1507.20,8.00 3000.00,8.00"/>
+        <lane id="art2_1" index="1" speed="13.89" length="1500.00" shape="1507.20,4.80 3000.00,4.80"/>
+        <lane id="art2_2" index="2" speed="13.89" length="1500.00" shape="1507.20,1.60 3000.00,1.60"/>
+    </edge>
+    <edge id="side_in" from="s1n" to="s1" priority="1" length="800.00">
+        <lane id="side_in_0" index="0" speed="13.89" length="800.00" shape="1501.60,800.00 1501.60,13.60"/>
+    </edge>
+    <edge id="side_out" from="s1" to="s1s" priority="1" length="800.00">
+        <lane id="side_out_0" index="0" speed="13.89" length="800.00" shape="1501.60,-4.00 1501.60,-800.00"/>
+    </edge>
+
+    <tlLogic id="s1" type="static" programID="0" offset="0">
+        <phase duration="42" state="GGrrrr"/>
+        <phase duration="3"  state="yyrrrr"/>
+        <phase duration="42" state="rrGGGG"/>
+        <phase duration="3"  state="rryyyy"/>
+    </tlLogic>
+
+    <junction id="e" type="dead_end" x="3000.00" y="0.00" incLanes="art2_0 art2_1 art2_2" intLanes="" shape="3000.00,9.60 3000.00,0.00"/>
+    <junction id="s1" type="traffic_light" x="1500.00" y="0.00" incLanes="side_in_0 art1_0 art1_1 art1_2" intLanes="" shape="1500.00,-4.00 1503.20,-4.00 1503.64,-1.78 1504.20,-1.00 1504.98,-0.44 1505.98,-0.11 1507.20,0.00 1507.20,9.60 1504.98,10.04 1504.20,10.60 1503.64,11.38 1503.31,12.38 1503.20,13.60 1500.00,13.60 1499.56,11.38 1499.00,10.60 1498.22,10.04 1497.22,9.71 1496.00,9.60 1496.00,0.00 1498.22,-0.44 1499.00,-1.00 1499.56,-1.78 1499.89,-2.78">
+        <request index="0" response="011100" foes="011100"/>
+        <request index="1" response="111100" foes="111100"/>
+        <request index="2" response="000000" foes="000011"/>
+        <request index="3" response="000000" foes="000011"/>
+        <request index="4" response="000000" foes="000011"/>
+        <request index="5" response="000000" foes="000010"/>
+    </junction>
+    <junction id="s1n" type="dead_end" x="1500.00" y="800.00" incLanes="" intLanes="" shape="1500.00,800.00 1503.20,800.00"/>
+    <junction id="s1s" type="dead_end" x="1500.00" y="-800.00" incLanes="side_out_0" intLanes="" shape="1503.20,-800.00 1500.00,-800.00"/>
+    <junction id="w" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="0.00,0.00 0.00,9.60"/>
+
+    <connection from="art1" to="art2" fromLane="0" toLane="0" tl="s1" linkIndex="2" dir="s" state="O"/>
+    <connection from="art1" to="art2" fromLane="1" toLane="1" tl="s1" linkIndex="3" dir="s" state="O"/>
+    <connection from="art1" to="art2" fromLane="2" toLane="2" tl="s1" linkIndex="4" dir="s" state="O"/>
+    <connection from="art1" to="side_out" fromLane="2" toLane="0" tl="s1" linkIndex="5" dir="r" state="O"/>
+    <connection from="side_in" to="art2" fromLane="0" toLane="0" tl="s1" linkIndex="0" dir="l" state="o"/>
+    <connection from="side_in" to="side_out" fromLane="0" toLane="0" tl="s1" linkIndex="1" dir="s" state="o"/>
+
+</net>

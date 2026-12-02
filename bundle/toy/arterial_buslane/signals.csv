@@ -1,0 +1,5 @@
+tl,offset_s,phase,duration_s,state
+s1,0,0,42,GGGrrrr
+s1,0,1,3,yyyrrrr
+s1,0,2,42,rrrGGGG
+s1,0,3,3,rrryyyy

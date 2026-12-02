@@ -1,0 +1,4 @@
+tl,offset_s,phase,duration_s,state
+t,0,0,22,G
+t,0,1,3,y
+t,0,2,65,r

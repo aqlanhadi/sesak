@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<routes>
+  <vType id="car" vClass="passenger" length="5" minGap="2.5" accel="2.6" decel="4.5" sigma="0.5" tau="1"/>
+  <vType id="bus" vClass="bus" length="12" minGap="2.5" accel="1.2" decel="4" sigma="0.5" tau="1"/>
+  <flow id="n_thru" type="car" from="n_in" to="s_out" begin="0" end="3600" vehsPerHour="420" departLane="best" departSpeed="max"/>
+  <flow id="n_left" type="car" from="n_in" to="e_out" begin="0" end="3600" vehsPerHour="120" departLane="best" departSpeed="max"/>
+  <flow id="n_right" type="car" from="n_in" to="w_out" begin="0" end="3600" vehsPerHour="90" departLane="best" departSpeed="max"/>
+  <flow id="s_thru" type="car" from="s_in" to="n_out" begin="0" end="3600" vehsPerHour="420" departLane="best" departSpeed="max"/>
+  <flow id="s_left" type="car" from="s_in" to="w_out" begin="0" end="3600" vehsPerHour="120" departLane="best" departSpeed="max"/>
+  <flow id="s_right" type="car" from="s_in" to="e_out" begin="0" end="3600" vehsPerHour="90" departLane="best" departSpeed="max"/>
+  <flow id="e_thru" type="car" from="e_in" to="w_out" begin="0" end="3600" vehsPerHour="420" departLane="best" departSpeed="max"/>
+  <flow id="e_left" type="car" from="e_in" to="s_out" begin="0" end="3600" vehsPerHour="120" departLane="best" departSpeed="max"/>
+  <flow id="e_right" type="car" from="e_in" to="n_out" begin="0" end="3600" vehsPerHour="90" departLane="best" departSpeed="max"/>
+  <flow id="w_thru" type="car" from="w_in" to="e_out" begin="0" end="3600" vehsPerHour="420" departLane="best" departSpeed="max"/>
+  <flow id="w_left" type="car" from="w_in" to="n_out" begin="0" end="3600" vehsPerHour="120" departLane="best" departSpeed="max"/>
+  <flow id="w_right" type="car" from="w_in" to="s_out" begin="0" end="3600" vehsPerHour="90" departLane="best" departSpeed="max"/>
+</routes>

@@ -1,0 +1,4 @@
+from_link,from_lane,to_link,to_lane,dir,tl,link_index
+neck,0,down,0,s,,
+neck,0,down,1,s,,
+up,1,neck,0,s,,

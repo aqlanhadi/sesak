@@ -1,0 +1,4 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+main_down,mj,m1,2000.00,2,27.78,3,all|all,,
+main_up,m0,mj,2000.00,2,27.78,3,all|all,,
+ramp,r0,mj,640.31,1,16.67,1,all,,

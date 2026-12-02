@@ -1,0 +1,5 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+local,t,x,1000.00,1,13.89,1,all,,
+main_down,d,b,2000.00,2,27.78,3,all|all,,
+main_up,a,d,2000.00,2,27.78,3,all|all,,
+offramp,d,t,353.55,1,16.67,1,all,,

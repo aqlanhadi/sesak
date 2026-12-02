@@ -1,0 +1,5 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+art1,w,s1,1500.00,3,13.89,3,bus|all|all,,
+art2,s1,e,1500.00,3,13.89,3,bus|all|all,,
+side_in,s1n,s1,800.00,1,13.89,1,all,,
+side_out,s1,s1s,800.00,1,13.89,1,all,,

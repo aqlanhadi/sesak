@@ -1,0 +1,3 @@
+id,kind,origin_link,dest_link,begin_s,end_s,veh_per_hour,vtype
+thru,flow,main_up,main_down,0,2400,2400,car
+exit,flow,main_up,local,0,2400,650,car

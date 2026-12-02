@@ -1,0 +1,7 @@
+id,x,y,type
+A,1000.00,1500.00,priority
+B,3000.00,-1500.00,priority
+E,4000.00,0.00,priority
+E0,4500.00,0.00,dead_end
+S,0.00,0.00,priority
+S0,-500.00,0.00,dead_end

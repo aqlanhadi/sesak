@@ -1,0 +1,231 @@
+{
+  "sumo": "1.28.0",
+  "sim_end_s": 7200,
+  "toys": [
+    {
+      "name": "bottleneck",
+      "purpose": "Lane drop 2->1. Queue forms upstream, then discharges at the bottleneck's capacity. Checks queue growth and discharge, the capacity drop and vehicle conservation.",
+      "links": 3,
+      "flows": 1,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 1300,
+        "arrived": 1300,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 192.5,
+        "p95_trip_s": 215.0
+      },
+      "sumo_meso": {
+        "inserted": 1300,
+        "arrived": 1300,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 196.8,
+        "p95_trip_s": 220.0
+      }
+    },
+    {
+      "name": "merge",
+      "purpose": "On-ramp merge onto a 2-lane expressway; the ramp yields. Checks merge capacity sharing and queueing on the minor approach.",
+      "links": 3,
+      "flows": 2,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 3700,
+        "arrived": 3700,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 249.0,
+        "p95_trip_s": 206.0
+      },
+      "sumo_meso": {
+        "inserted": 3700,
+        "arrived": 3700,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 228.8,
+        "p95_trip_s": 643.0
+      }
+    },
+    {
+      "name": "signal",
+      "purpose": "Four-arm fixed-time signal (netconvert's default program, 90 s cycle). Checks junction capacity per movement and opposed right turns.",
+      "links": 8,
+      "flows": 12,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2524,
+        "arrived": 2524,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 173.1,
+        "p95_trip_s": 212.0
+      },
+      "sumo_meso": {
+        "inserted": 2524,
+        "arrived": 2524,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 161.9,
+        "p95_trip_s": 198.0
+      }
+    },
+    {
+      "name": "spillback",
+      "purpose": "An off-ramp ends at a signal with a short green (about 400 veh/h). Ramp demand exceeds that, so the ramp queue spills back into the expressway's kerb lane and delays through traffic.",
+      "links": 4,
+      "flows": 2,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2034,
+        "arrived": 2034,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 358.1,
+        "p95_trip_s": 1117.0
+      },
+      "sumo_meso": {
+        "inserted": 2034,
+        "arrived": 2034,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 347.1,
+        "p95_trip_s": 705.0
+      }
+    },
+    {
+      "name": "arterial_general",
+      "purpose": "A 3 km, 3-lane signalised arterial. In the 'buslane' variant the kerb lane is bus-only. Compare the pair for the lane-conversion effect on cars and buses.",
+      "links": 4,
+      "flows": 3,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2625,
+        "arrived": 2625,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 250.9,
+        "p95_trip_s": 310.0
+      },
+      "sumo_meso": {
+        "inserted": 2625,
+        "arrived": 2625,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 236.7,
+        "p95_trip_s": 286.0
+      }
+    },
+    {
+      "name": "arterial_buslane",
+      "purpose": "A 3 km, 3-lane signalised arterial. In the 'buslane' variant the kerb lane is bus-only. Compare the pair for the lane-conversion effect on cars and buses.",
+      "links": 4,
+      "flows": 3,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2625,
+        "arrived": 2625,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 582.2,
+        "p95_trip_s": 761.0
+      },
+      "sumo_meso": {
+        "inserted": 2625,
+        "arrived": 2625,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 542.1,
+        "p95_trip_s": 717.0
+      }
+    },
+    {
+      "name": "braess_base",
+      "purpose": "Braess network. links.csv carries the textbook linear costs (cost_a_min, cost_b_min_per_veh); analytic.json gives the equilibria the solver must reproduce.",
+      "links": 6,
+      "flows": 1,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2400,
+        "arrived": 2400,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 642.4,
+        "p95_trip_s": 2220.0
+      },
+      "sumo_meso": {
+        "inserted": 2400,
+        "arrived": 2400,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 610.1,
+        "p95_trip_s": 1183.0
+      }
+    },
+    {
+      "name": "braess_shortcut",
+      "purpose": "Braess network. links.csv carries the textbook linear costs (cost_a_min, cost_b_min_per_veh); analytic.json gives the equilibria the solver must reproduce.",
+      "links": 7,
+      "flows": 1,
+      "trips": 0,
+      "sumo_micro": {
+        "inserted": 2400,
+        "arrived": 2400,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 584.8,
+        "p95_trip_s": 1511.0
+      },
+      "sumo_meso": {
+        "inserted": 2400,
+        "arrived": 2400,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 610.1,
+        "p95_trip_s": 1183.0
+      }
+    },
+    {
+      "name": "grid",
+      "purpose": "6x6 signalised grid, 2,500 random trips with a fixed seed. A stress test for conservation, spillback across junctions and gridlock (teleporting is off, so SUMO can lock up too).",
+      "links": 120,
+      "flows": 0,
+      "trips": 2500,
+      "sumo_micro": {
+        "inserted": 2500,
+        "arrived": 2500,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 184.3,
+        "p95_trip_s": 294.0
+      },
+      "sumo_meso": {
+        "inserted": 2500,
+        "arrived": 2500,
+        "running_at_end": 0,
+        "waiting_to_insert_at_end": 0,
+        "teleports": 0,
+        "mean_trip_s": 158.7,
+        "p95_trip_s": 243.0
+      }
+    }
+  ]
+}

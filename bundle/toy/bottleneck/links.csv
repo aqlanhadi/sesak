@@ -1,0 +1,4 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+down,n2,n3,2000.00,2,27.78,1,all|all,,
+neck,n1,n2,500.00,1,27.78,1,all,,
+up,n0,n1,2000.00,2,27.78,1,all|all,,

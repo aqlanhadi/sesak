@@ -1,0 +1,50 @@
+{
+  "units": "cost in minutes, x in vehicles; t = a + b*x",
+  "demand": {
+    "S->E": 4000
+  },
+  "links": {
+    "SA": [
+      0,
+      0.01
+    ],
+    "AE": [
+      45,
+      0
+    ],
+    "SB": [
+      45,
+      0
+    ],
+    "BE": [
+      0,
+      0.01
+    ],
+    "AB": [
+      0,
+      0
+    ]
+  },
+  "equilibrium": {
+    "base": {
+      "flows": {
+        "SA": 2000,
+        "AE": 2000,
+        "SB": 2000,
+        "BE": 2000
+      },
+      "route_cost": 65
+    },
+    "shortcut": {
+      "flows": {
+        "SA": 4000,
+        "AB": 4000,
+        "BE": 4000,
+        "AE": 0,
+        "SB": 0
+      },
+      "route_cost": 80
+    }
+  },
+  "note": "Adding the zero-cost link AB raises everyone's cost from 65 to 80 (Braess's paradox). The SUMO net is a physical stand-in for route-choice experiments; the paradox is only guaranteed under these analytic costs."
+}

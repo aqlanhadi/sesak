@@ -1,0 +1,15 @@
+[project]
+name = "sesak"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+    "osmium>=4.3.2",
+    "rasterio>=1.5.2",
+    "shapely>=2.2.0",
+]
+
+[dependency-groups]
+ref = [
+    "eclipse-sumo==1.28.0",
+]

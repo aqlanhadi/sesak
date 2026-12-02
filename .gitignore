@@ -1,0 +1,12 @@
+.cache/
+.venv/
+__pycache__/
+*.pyc
+out/
+node_modules/
+dist/
+.DS_Store
+
+# generated or too large to commit (rebuild with tools/)
+bundle/toy/*/reference/
+bundle/regions/klang_valley/

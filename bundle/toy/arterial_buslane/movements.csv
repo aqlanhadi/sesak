@@ -1,0 +1,8 @@
+from_link,from_lane,to_link,to_lane,dir,tl,link_index
+art1,0,art2,0,s,s1,3
+art1,1,art2,1,s,s1,4
+art1,2,art2,2,s,s1,5
+art1,2,side_out,0,r,s1,6
+side_in,0,art2,0,l,s1,0
+side_in,0,art2,1,l,s1,1
+side_in,0,side_out,0,s,s1,2

@@ -1,0 +1,139 @@
+{
+  "bbox_lon_lat": [
+    101.6,
+    2.855,
+    101.755,
+    3.005
+  ],
+  "definition": "bbox",
+  "buffer_km": 0,
+  "roads": {
+    "nodes": 122281,
+    "ways": 24105,
+    "relations": 1961,
+    "ways_missing_locations": 0,
+    "trim": {
+      "simplify_m": 2.0,
+      "nodes_before": 122281,
+      "nodes_after": 69614,
+      "way_length_change_pct": -0.74
+    },
+    "toll_booth_nodes": 14,
+    "traffic_signals_nodes": 597,
+    "bus_stop_nodes": 590,
+    "roundabout_ways": 294,
+    "turn_restrictions": 1924,
+    "route_train": 10,
+    "route_bus": 24,
+    "route_subway": 2,
+    "road_km_by_class": {
+      "service": 941.2,
+      "residential": 941.0,
+      "unclassified": 398.9,
+      "tertiary": 309.0,
+      "primary": 219.9,
+      "secondary": 171.3,
+      "motorway": 139.5,
+      "cycleway": 105.0,
+      "motorway_link": 81.8,
+      "primary_link": 50.8,
+      "trunk": 35.1,
+      "trunk_link": 17.0,
+      "tertiary_link": 16.1,
+      "secondary_link": 13.5,
+      "living_street": 0.5
+    },
+    "drivable_km": 3335.7,
+    "tag_coverage_share_of_drivable_km": {
+      "lanes": 0.207,
+      "maxspeed": 0.082,
+      "oneway": 0.439,
+      "name": 0.476,
+      "cycleway_tags": 0.01,
+      "bus_lane_tags": 0.0
+    },
+    "expressway_refs_km": {
+      "E6": 43.7,
+      "29": 35.1,
+      "E26": 34.4,
+      "E2": 17.9,
+      "E20": 16.9,
+      "E11": 13.6,
+      "E18": 12.5,
+      "E9": 0.6
+    }
+  },
+  "population": {
+    "cells": 33480,
+    "populated_cells": 27037,
+    "persons": 552626,
+    "max_persons_per_cell": 93.5,
+    "grid_shape": [
+      180,
+      186
+    ],
+    "cell_deg": [
+      0.00083333333,
+      0.00083333333
+    ]
+  },
+  "activity": {
+    "context_clip": {
+      "nodes": 164030,
+      "ways": 32735,
+      "relations": 47,
+      "ways_missing_locations": 0
+    },
+    "landuse_cells": {
+      "none": 16584,
+      "residential": 7624,
+      "commercial": 552,
+      "retail": 194,
+      "industrial": 717,
+      "education": 1800,
+      "institutional": 114,
+      "health": 66,
+      "transport": 8,
+      "open": 5821
+    },
+    "buildings": {
+      "untyped": 8042,
+      "nonresidential": 3807,
+      "residential": 17742
+    },
+    "building_footprint_km2": {
+      "residential": 6.41,
+      "nonresidential": 3.67,
+      "untyped": 5.33
+    },
+    "pois": 1960
+  },
+  "boundaries": {
+    "admin_level_4": 3,
+    "admin_level_6": 5,
+    "admin_level_8": 3
+  },
+  "control_totals": {
+    "rows": 5586,
+    "latest_total_thousands": {
+      "Sepang": {
+        "year": 2026,
+        "pop": 354.1
+      },
+      "W.P. Putrajaya": {
+        "year": 2026,
+        "pop": 121.4
+      }
+    }
+  },
+  "files_mb": {
+    "boundaries.geojson": 0.21,
+    "buildings.tif": 0.04,
+    "control_totals.csv": 0.31,
+    "landuse.tif": 0.01,
+    "pois.tif": 0.0,
+    "population.tif": 0.11,
+    "roads.osm.pbf": 0.9
+  },
+  "build_s": 44.0
+}

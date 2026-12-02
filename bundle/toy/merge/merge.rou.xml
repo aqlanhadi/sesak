@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<routes>
+  <vType id="car" vClass="passenger" length="5" minGap="2.5" accel="2.6" decel="4.5" sigma="0.5" tau="1"/>
+  <vType id="bus" vClass="bus" length="12" minGap="2.5" accel="1.2" decel="4" sigma="0.5" tau="1"/>
+  <flow id="main" type="car" from="main_up" to="main_down" begin="0" end="3600" vehsPerHour="2800" departLane="best" departSpeed="max"/>
+  <flow id="ramp" type="car" from="ramp" to="main_down" begin="0" end="3600" vehsPerHour="900" departLane="best" departSpeed="max"/>
+</routes>

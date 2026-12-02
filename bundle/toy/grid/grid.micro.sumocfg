@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <input>
+    <net-file value="grid.net.xml"/>
+    <route-files value="grid.rou.xml"/>
+    <additional-files value="grid.micro.add.xml"/>
+  </input>
+  <time><begin value="0"/><end value="7200"/><step-length value="1"/></time>
+  <processing>
+    <time-to-teleport value="-1"/>
+  </processing>
+  <random_number><seed value="42"/></random_number>
+  <output>
+    <tripinfo-output value="reference/micro/tripinfo.xml.gz"/>
+    <summary-output value="reference/micro/summary.xml.gz"/>
+  </output>
+  <report><no-step-log value="true"/><no-warnings value="true"/></report>
+</configuration>

@@ -1,0 +1,9 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+e_in,e,c,1000.00,2,13.89,1,all|all,,
+e_out,c,e,1000.00,2,13.89,1,all|all,,
+n_in,n,c,1000.00,2,13.89,1,all|all,,
+n_out,c,n,1000.00,2,13.89,1,all|all,,
+s_in,s,c,1000.00,2,13.89,1,all|all,,
+s_out,c,s,1000.00,2,13.89,1,all|all,,
+w_in,w,c,1000.00,2,13.89,1,all|all,,
+w_out,c,w,1000.00,2,13.89,1,all|all,,

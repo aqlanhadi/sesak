@@ -1,0 +1,17 @@
+from_link,from_lane,to_link,to_lane,dir,tl,link_index
+e_in,0,s_out,0,l,c,4
+e_in,0,w_out,0,s,c,5
+e_in,1,w_out,1,s,c,6
+e_in,1,n_out,1,r,c,7
+n_in,0,e_out,0,l,c,8
+n_in,0,s_out,0,s,c,9
+n_in,1,s_out,1,s,c,10
+n_in,1,w_out,1,r,c,11
+s_in,0,w_out,0,l,c,0
+s_in,0,n_out,0,s,c,1
+s_in,1,n_out,1,s,c,2
+s_in,1,e_out,1,r,c,3
+w_in,0,n_out,0,l,c,12
+w_in,0,e_out,0,s,c,13
+w_in,1,e_out,1,s,c,14
+w_in,1,s_out,1,r,c,15

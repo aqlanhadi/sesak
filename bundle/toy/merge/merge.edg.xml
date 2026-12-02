@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<edges><edge from="m0" to="mj" numLanes="2" speed="27.78" priority="3" length="2000.00" id="main_up" /><edge from="r0" to="mj" numLanes="1" speed="16.67" priority="1" length="640.31" id="ramp" /><edge from="mj" to="m1" numLanes="2" speed="27.78" priority="3" length="2000.00" id="main_down" /></edges>

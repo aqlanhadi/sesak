@@ -1,0 +1,4 @@
+id,kind,origin_link,dest_link,begin_s,end_s,veh_per_hour,vtype
+cars,flow,art1,art2,0,3600,2300,car
+side,flow,side_in,side_out,0,3600,300,car
+bus,flow,art1,art2,0,3600,24,bus

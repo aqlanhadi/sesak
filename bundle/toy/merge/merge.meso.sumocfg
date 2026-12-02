@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+  <input>
+    <net-file value="merge.net.xml"/>
+    <route-files value="merge.rou.xml"/>
+    <additional-files value="merge.meso.add.xml"/>
+  </input>
+  <time><begin value="0"/><end value="7200"/><step-length value="1"/></time>
+  <processing>
+    <time-to-teleport value="-1"/>
+    <mesosim value="true"/>
+    <meso-junction-control value="true"/>
+    <meso-lane-queue value="true"/>
+  </processing>
+  <random_number><seed value="42"/></random_number>
+  <output>
+    <tripinfo-output value="reference/meso/tripinfo.xml.gz"/>
+    <summary-output value="reference/meso/summary.xml.gz"/>
+  </output>
+  <report><no-step-log value="true"/><no-warnings value="true"/></report>
+</configuration>

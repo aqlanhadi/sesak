@@ -1,0 +1,5 @@
+id,x,y,type
+n0,0.00,0.00,dead_end
+n1,2000.00,0.00,priority
+n2,2500.00,0.00,priority
+n3,4500.00,0.00,dead_end

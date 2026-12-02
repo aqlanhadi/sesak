@@ -1,0 +1,8 @@
+id,from,to,length_m,lanes,speed_mps,priority,lane_allow,cost_a_min,cost_b_min_per_veh
+AB,A,B,3605.55,2,27.78,1,all|all,0,0
+AE,A,E,3354.10,2,27.78,1,all|all,45,0
+BE,B,E,1802.78,1,11.11,1,all,0,0.01
+SA,S,A,1802.78,1,11.11,1,all,0,0.01
+SB,S,B,3354.10,2,27.78,1,all|all,45,0
+sink,E,E0,500.00,2,27.78,1,all|all,,
+src,S0,S,500.00,2,27.78,1,all|all,,

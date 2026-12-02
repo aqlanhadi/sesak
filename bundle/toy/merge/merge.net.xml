@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-02T10:21:40.512964+08:00 by Eclipse SUMO netconvert 1.28.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <node-files value="merge.nod.xml"/>
+        <edge-files value="merge.edg.xml"/>
+    </input>
+
+    <output>
+        <output-file value="merge.net.xml"/>
+    </output>
+
+    <processing>
+        <offset.disable-normalization value="true"/>
+        <lefthand value="true"/>
+    </processing>
+
+    <junctions>
+        <no-internal-links value="true"/>
+        <no-turnarounds value="true"/>
+    </junctions>
+
+    <report>
+        <no-warnings value="true"/>
+    </report>
+
+</netconvertConfiguration>
+-->
+
+<net version="1.20" junctionCornerDetail="5" lefthand="true" limitTurnSpeed="5.50" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/net_file.xsd">
+
+    <location netOffset="0.00,0.00" convBoundary="0.00,-400.00,4000.00,0.00" origBoundary="0.00,-400.00,4000.00,0.00" projParameter="!"/>
+
+    <edge id="main_down" from="mj" to="m1" priority="3" length="2000.00">
+        <lane id="main_down_0" index="0" speed="27.78" length="2000.00" acceleration="1" shape="2001.50,4.80 4000.00,4.80"/>
+        <lane id="main_down_1" index="1" speed="27.78" length="2000.00" shape="2001.50,1.60 4000.00,1.60"/>
+    </edge>
+    <edge id="main_up" from="m0" to="mj" priority="3" length="2000.00">
+        <lane id="main_up_0" index="0" speed="27.78" length="2000.00" shape="-0.00,4.80 1993.38,4.80"/>
+        <lane id="main_up_1" index="1" speed="27.78" length="2000.00" shape="-0.00,1.60 1993.38,1.60"/>
+    </edge>
+    <edge id="ramp" from="r0" to="mj" priority="1" length="640.31">
+        <lane id="ramp_0" index="0" speed="16.67" length="640.31" shape="1499.00,-398.75 1994.71,-2.19"/>
+    </edge>
+
+    <junction id="m0" type="dead_end" x="0.00" y="0.00" incLanes="" intLanes="" shape="-0.00,0.00 -0.00,6.40"/>
+    <junction id="m1" type="dead_end" x="4000.00" y="0.00" incLanes="main_down_0 main_down_1" intLanes="" shape="4000.00,6.40 4000.00,0.00"/>
+    <junction id="mj" type="priority" x="2000.00" y="0.00" incLanes="main_up_0 main_up_1 ramp_0" intLanes="" shape="2001.50,0.00 2001.50,6.40 1993.38,6.40 1993.38,0.00 1994.08,-0.10 1994.21,-0.23 1994.19,-0.42 1994.02,-0.65 1993.71,-0.94 1995.71,-3.44 1997.63,-1.61 1998.33,-0.93 1999.09,-0.42 2000.08,-0.11">
+        <request index="0" response="000" foes="100"/>
+        <request index="1" response="000" foes="100"/>
+        <request index="2" response="011" foes="011"/>
+    </junction>
+    <junction id="r0" type="dead_end" x="1500.00" y="-400.00" incLanes="" intLanes="" shape="1500.00,-400.00 1498.00,-397.50"/>
+
+    <connection from="main_up" to="main_down" fromLane="0" toLane="0" dir="s" state="M"/>
+    <connection from="main_up" to="main_down" fromLane="1" toLane="1" dir="s" state="M"/>
+    <connection from="ramp" to="main_down" fromLane="0" toLane="1" dir="s" state="m"/>
+
+</net>

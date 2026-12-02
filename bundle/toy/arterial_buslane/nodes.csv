@@ -1,0 +1,6 @@
+id,x,y,type
+e,3000.00,0.00,dead_end
+s1,1500.00,0.00,traffic_light
+s1n,1500.00,800.00,dead_end
+s1s,1500.00,-800.00,dead_end
+w,0.00,0.00,dead_end

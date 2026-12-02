@@ -1,0 +1,13 @@
+id,kind,origin_link,dest_link,begin_s,end_s,veh_per_hour,vtype
+n_thru,flow,n_in,s_out,0,3600,420,car
+n_left,flow,n_in,e_out,0,3600,120,car
+n_right,flow,n_in,w_out,0,3600,90,car
+s_thru,flow,s_in,n_out,0,3600,420,car
+s_left,flow,s_in,w_out,0,3600,120,car
+s_right,flow,s_in,e_out,0,3600,90,car
+e_thru,flow,e_in,w_out,0,3600,420,car
+e_left,flow,e_in,s_out,0,3600,120,car
+e_right,flow,e_in,n_out,0,3600,90,car
+w_thru,flow,w_in,e_out,0,3600,420,car
+w_left,flow,w_in,n_out,0,3600,120,car
+w_right,flow,w_in,s_out,0,3600,90,car

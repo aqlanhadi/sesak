@@ -1,0 +1,2 @@
+id,kind,origin_link,dest_link,begin_s,end_s,veh_per_hour,vtype
+od,flow,src,sink,0,3600,2400,car
