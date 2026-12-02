@@ -1,6 +1,6 @@
 # Data licences
 
-Data in bundle/ is NOT covered by the MIT licence above. It is derived from
+Data in bundle/ is NOT covered by the MIT licence in LICENSE. It is derived from
 third-party sources and stays under their terms:
 
   bundle/regions/*/roads.osm.pbf, landuse.tif, buildings.tif, pois.tif,
