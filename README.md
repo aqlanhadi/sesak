@@ -47,5 +47,5 @@ records the snapshot and checksums the committed bundle was built from.
 
 ## Licence
 
-Code: MIT, see [`LICENSE`](LICENSE). The data in `bundle/` stays under its sources' terms:
+Code: MIT, see [`LICENSE`](LICENSE). The data in `bundle/` stays under its sources' terms (see [`DATA_LICENSE.md`](DATA_LICENSE.md)):
 OpenStreetMap data under ODbL 1.0 (© OpenStreetMap contributors), WorldPop and DOSM under CC BY 4.0.
